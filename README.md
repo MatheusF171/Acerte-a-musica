@@ -1,8 +1,8 @@
-<h1 align="center">🎵 Acerte a Música</h1>
+<h1 align="center">Acerte a Música</h1>
 
 <p align="center">
-  Ouça <b>0,1 segundo</b>… e vá liberando mais se precisar.<br>
-  Um jogo de adivinhar músicas a partir de playlists do Spotify ou do Deezer, direto no navegador.
+  Ouça 0,1 segundo da música e vá liberando mais tempo se precisar.<br>
+  Jogo de adivinhar músicas a partir de playlists do Spotify ou do Deezer, direto no navegador.
 </p>
 
 <p align="center">
@@ -16,30 +16,26 @@
 
 ## Como funciona
 
-1. Cole o link de uma **playlist pública** do Spotify ou do Deezer.
-2. Escolha o número de rodadas (5, 10, 20 ou infinito) e se o trecho começa **no refrão** ou **no início**.
-3. A música toca por apenas **0,1 s**. Não reconheceu? Pule para liberar mais tempo: 0,5 s, 1 s, 5 s e 10 s.
-4. Quanto mais cedo você acertar, mais pontos ganha (de **100** até **20** por música).
+1. Cole o link de uma playlist pública do Spotify ou do Deezer.
+2. Escolha o número de rodadas (5, 10, 20 ou infinito) e se o trecho começa no refrão ou no início da música.
+3. A música toca por apenas 0,1 s. Se não reconhecer, pule para liberar mais tempo: 0,5 s, 1 s, 5 s e 10 s.
+4. Quanto mais cedo você acertar, mais pontos ganha, de 100 até 20 por música.
 
 No fim aparecem os acertos, o acerto mais rápido, o tempo médio e a maior sequência, com um botão para compartilhar o resultado.
 
-## Destaques
+## Recursos
 
-- 🔥 **Detecção do refrão**: o jogo analisa a prévia com a **Web Audio API**, encontra o trecho de maior energia sonora e alinha o corte com a batida mais forte.
-- ✂️ **Corte preciso** do áudio, mesmo em trechos de 0,1 segundo.
-- 🎧 **Dois modos de áudio**:
-  - **Prévia de 30 s**, que não precisa de login;
-  - **Música completa** pelo Spotify Web Playback SDK, com login de conta Premium.
-- 💾 Lembra as playlists usadas recentemente e o volume escolhido.
-- 📱 Layout responsivo, funciona no celular.
+- O jogo detecta o refrão: analisa a prévia com a Web Audio API, encontra o trecho de maior energia sonora e alinha o corte com a batida mais forte.
+- O corte do áudio é preciso mesmo em trechos de 0,1 segundo.
+- Há dois modos de áudio: a prévia de 30 s, que não precisa de login, e a música completa pelo Spotify Web Playback SDK, que exige login com conta Premium.
+- O jogo lembra as playlists usadas recentemente e o volume escolhido.
+- O layout é responsivo e funciona no celular.
 
 ## Como rodar
 
 O projeto é uma página única (`index.html`), sem frameworks nem build.
 
-- **Netlify**: publique a pasta. O arquivo `_redirects` repassa `/api/embed/*` para o Spotify, o que permite ler as playlists sem bloqueio de CORS.
-- **Música completa (opcional)**: crie um app em [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), marque *Web API* e *Web Playback SDK*, adicione a URL do site em *Redirect URIs* e cole o Client ID na tela do jogo.
-
----
+- Netlify: publique a pasta. O arquivo `_redirects` repassa `/api/embed/*` para o Spotify, o que permite ler as playlists sem bloqueio de CORS.
+- Música completa (opcional): crie um app em [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), marque *Web API* e *Web Playback SDK*, adicione a URL do site em *Redirect URIs* e cole o Client ID na tela do jogo.
 
 <p align="center">Feito por <a href="https://github.com/MatheusF171">Matheus Fellipe</a>.</p>
